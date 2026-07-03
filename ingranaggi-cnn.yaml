@@ -1,0 +1,13 @@
+dataset:
+  path: data/ingranaggio_finale/classification
+  batch_size: 32
+  n_splits: 10
+
+training:
+  epochs: 50
+  lr: 5e-4
+  patience: 15
+
+model:
+  num_labels: 2
+  name: "efficientnet_b0"

@@ -1,0 +1,13 @@
+dataset:
+  path: data/anomaly_det_Scodellini
+  batch_size: 32
+  n_splits: 10
+
+training:
+  epochs: 50
+  lr: 5e-4
+  patience: 5
+
+model:
+  num_labels: 2
+  name: "google/vit-large-patch16-224-in21k"
